@@ -1,1 +1,1 @@
-console.log('hello from base app!')
+console.log('hello from base app !')
